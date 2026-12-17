@@ -1,0 +1,6 @@
+{
+  "appId": "com.roomix.smartclassroom",
+  "appName": "ROOMIX",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
